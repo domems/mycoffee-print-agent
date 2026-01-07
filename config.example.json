@@ -1,0 +1,22 @@
+{
+  "apiBase": "https://api.example.com",
+  "token": "PASTE_TOKEN_HERE",
+  "pollIntervalMs": 2500,
+  "heartbeatIntervalMs": 30000,
+  "requestTimeoutMs": 5000,
+  "logFile": "./mycoffee-agent.log",
+  "logMaxBytes": 1000000,
+  "printers": {
+    "kitchen": {
+      "type": "lan",
+      "address": "192.168.1.50:9100",
+      "paperWidth": 80
+    },
+    "bar": {
+      "type": "usb",
+      "vendorId": "0x04b8",
+      "productId": "0x0e15",
+      "paperWidth": 58
+    }
+  }
+}

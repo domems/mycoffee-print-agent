@@ -1,0 +1,20 @@
+{
+  "name": "mycoffee-print-agent",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "mycoffee-agent": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js run",
+    "doctor": "node index.js doctor",
+    "test": "node index.js test",
+    "pair": "node index.js pair"
+  },
+  "dependencies": {
+    "escpos": "^3.0.0-alpha.6",
+    "escpos-usb": "^3.0.0-alpha.4"
+  }
+}
